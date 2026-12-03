@@ -18,3 +18,5 @@ Perkembangan teknologi pemrograman dapat dimanfaatkan untuk membuat sebuah aplik
 
 Melalui program ini, perhitungan konsumsi energi listrik dan estimasi biaya dapat dilakukan secara otomatis menggunakan rumus yang telah ditentukan. Selain membantu pengguna memahami penggunaan energi listrik, pembuatan program ini juga menjadi penerapan konsep dasar pemrograman Java, seperti variabel, input dan output, operator aritmatika, percabangan, serta perulangan dalam menyelesaikan permasalahan sederhana di bidang Teknik Elektro.
 
+<img width="3460" height="6772" alt="image" src="https://github.com/user-attachments/assets/0e7e64d5-978b-40f0-908e-63d9c17b08d2" />
+
